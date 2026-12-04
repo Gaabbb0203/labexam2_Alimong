@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "913501329372",
+    "project_id": "labexam2-alimong",
+    "storage_bucket": "labexam2-alimong.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:913501329372:android:d89c1b1872fd1b1faa6119",
+        "android_client_info": {
+          "package_name": "com.example.labexam2_alimong"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKjwd-QTAwG1hKwBzha5TJiuQ__8q9kQQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
